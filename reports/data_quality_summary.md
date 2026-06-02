@@ -1,6 +1,6 @@
 # Data Quality Summary
 
-## Findings
+ Findings
 
 1. No missing values found.
 2. No invalid AMFI codes detected.
